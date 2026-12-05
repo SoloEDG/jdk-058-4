@@ -1,0 +1,12 @@
+export { TerrainMap } from './ui/TerrainMap';
+export { BreakthroughChart } from './ui/BreakthroughChart';
+export { ConfigPanel } from './ui/ConfigPanel';
+export { DiagnosisPanel } from './ui/DiagnosisPanel';
+export { MassBalancePanel } from './ui/MassBalancePanel';
+export { RecordsPanel } from './ui/RecordsPanel';
+export { useTracerLab } from '../../app/useTracerLab';
+export { simulate, DEFAULT_CONFIG } from './model/engine';
+export type { ExperimentConfig, SimResult, Diagnosis } from './model/engine';
+export { createRunRecord, evaluateHoldout, buildMapOverlay, buildExportDocument } from './model/records';
+export type { RunRecord, HoldoutResult, MapOverlay } from './model/records';
+export { downloadJson, timestampSlug } from './lib/document';
